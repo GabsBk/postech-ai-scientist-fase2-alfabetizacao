@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Credenciais e dados locais
+.env
+*-key.json
+*credentials*.json
+service-account*.json
+data/*
+!data/README.md
+*.parquet
+*.csv
